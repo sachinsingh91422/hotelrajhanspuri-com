@@ -10,9 +10,9 @@ export function MobileNav() {
 }
 
 const images = [
-  { src: '/images/hotel-hero.png', alt: 'Illustrative coastal hotel exterior' },
-  { src: '/images/room.png', alt: 'Illustrative hotel room interior' },
-  { src: '/images/dining.png', alt: 'Illustrative Indian dining setting' },
+  { src: '/images/hotel-hero.webp', alt: 'Illustrative coastal hotel exterior' },
+  { src: '/images/room.webp', alt: 'Illustrative hotel room interior' },
+  { src: '/images/dining.webp', alt: 'Illustrative Indian dining setting' },
 ]
 export function Gallery() {
   const dialog = useRef<HTMLDialogElement>(null)
