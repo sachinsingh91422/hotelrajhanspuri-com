@@ -10,15 +10,16 @@ export function MobileNav() {
 }
 
 const images = [
-  { src: '/images/hotel-hero.png', alt: 'Illustrative coastal hotel exterior' },
-  { src: '/images/room.png', alt: 'Illustrative hotel room interior' },
-  { src: '/images/dining.png', alt: 'Illustrative Indian dining setting' },
+  { src: 'https://hebbkx1anhila5yf.public.blob.vercel-storage.com/WhatsApp%20Image%202026-12-11%20at%2021.21.05-OwvrALSzLEB74tXccc9oAIFRBBSNxW.jpeg', alt: 'Exterior of the Rajhans restaurant with a decorated entrance', illustrative: false },
+  { src: '/images/hotel-hero.png', alt: 'Illustrative coastal hotel exterior', illustrative: true },
+  { src: '/images/room.png', alt: 'Illustrative hotel room interior', illustrative: true },
+  { src: '/images/dining.png', alt: 'Illustrative Indian dining setting', illustrative: true },
 ]
 export function Gallery() {
   const dialog = useRef<HTMLDialogElement>(null)
   const [active, setActive] = useState(0)
   function openImage(index: number) { setActive(index); dialog.current?.showModal() }
-  return <><div className="gallery-grid">{images.map((image, i) => <button key={image.src} onClick={() => openImage(i)} aria-label={`View ${image.alt}`}><img src={image.src} alt={image.alt} loading="lazy" /><span>VIEW IMAGE ↗</span></button>)}</div><dialog className="lightbox" ref={dialog} onClick={(event) => { if (event.target === dialog.current) dialog.current?.close() }}><div className="lightbox-inner"><button className="lightbox-close" onClick={() => dialog.current?.close()} aria-label="Close image"><X /></button><img src={images[active].src} alt={images[active].alt} /><p>{images[active].alt} · Not a photograph of the property</p><div><button onClick={() => setActive((active + images.length - 1) % images.length)}>← Previous</button><button onClick={() => setActive((active + 1) % images.length)}>Next →</button></div></div></dialog></>
+  return <><div className="gallery-grid">{images.map((image, i) => <button key={image.src} onClick={() => openImage(i)} aria-label={`View ${image.alt}`}><img src={image.src} alt={image.alt} loading="lazy" /><span>VIEW IMAGE ↗</span></button>)}</div><dialog className="lightbox" ref={dialog} onClick={(event) => { if (event.target === dialog.current) dialog.current?.close() }}><div className="lightbox-inner"><button className="lightbox-close" onClick={() => dialog.current?.close()} aria-label="Close image"><X /></button><img src={images[active].src} alt={images[active].alt} /><p>{images[active].alt}{images[active].illustrative && ' · Not a photograph of the property'}</p><div><button onClick={() => setActive((active + images.length - 1) % images.length)}>← Previous</button><button onClick={() => setActive((active + 1) % images.length)}>Next →</button></div></div></dialog></>
 }
 
 export function BookingForm() {
