@@ -9,7 +9,7 @@ const rooms = ['ac-room', 'non-ac-saver', 'non-ac-room']
 export default async function Page() {
   const roomEntries = await Promise.all(rooms.map((slug) => cms.getEntry('rooms', slug)))
   return <main id="home">
-    <div className="topline"><span><MapPin size={13} /> PURI, ODISHA</span><span>YOUR STAY, MADE PERSONAL <span className="topline-star">✦</span> <a href="tel:+917008791633">+91 70087 91633</a></span></div>
+    <div className="topline"><span><MapPin size={13} /> PURI, ODISHA</span><span>RECEPTION <span className="topline-star">✦</span> <a href="tel:+919102996110">+91 91029 96110</a></span></div>
     <header className="header">
       <a href="#home" className="brand" aria-label="Hotel Rajhans home"><span className="brand-mark">R<span>✦</span></span><span><strong>HOTEL RAJHANS</strong><small>HOMESTAY & RESTAURANT</small></span></a>
       <nav className="desktop-nav" aria-label="Main navigation"><a href="#home">Home</a><a href="#about">About Us</a><a href="#rooms">Rooms</a><a href="#restaurant">Restaurant</a><a href="#amenities">Amenities</a><a href="#gallery">Gallery</a><a href="#contact">Contact Us</a></nav>
