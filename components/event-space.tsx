@@ -33,7 +33,7 @@ export function EventSpace() {
           </ul>
           <div className="events-actions">
             <a className="button button-gold" href="#booking">PLAN YOUR EVENT <ArrowRight size={16} /></a>
-            <a className="events-call" href="tel:+917008791633"><Phone size={14} /> Talk to our manager: +91 70087 91633</a>
+            <a className="events-call" href="tel:+919102996110"><Phone size={14} /> Talk to our manager: +91 91029 96110</a>
           </div>
         </div>
       </div>
