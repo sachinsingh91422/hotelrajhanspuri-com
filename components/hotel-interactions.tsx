@@ -3,7 +3,7 @@
 import { useRef, useState } from 'react'
 import { ArrowRight, Menu, X } from 'lucide-react'
 
-const nav = [['Home', '#home'], ['About Us', '#about'], ['Rooms', '#rooms'], ['Restaurant', '#restaurant'], ['Amenities', '#amenities'], ['Gallery', '#gallery'], ['Contact Us', '#contact']]
+const nav = [['Home', '#home'], ['About Us', '#about'], ['Rooms', '#rooms'], ['Events', '#events'], ['Restaurant', '#restaurant'], ['Amenities', '#amenities'], ['Gallery', '#gallery'], ['Contact Us', '#contact']]
 export function MobileNav() {
   const [open, setOpen] = useState(false)
   return <div className="mobile-nav"><button className="menu-button" onClick={() => setOpen(!open)} aria-expanded={open} aria-label={open ? 'Close menu' : 'Open menu'}>{open ? <X /> : <Menu />}</button>{open && <nav aria-label="Mobile navigation">{nav.map(([label, link]) => <a onClick={() => setOpen(false)} key={label} href={link}>{label}</a>)}<a className="mobile-book" onClick={() => setOpen(false)} href="#booking">Book your stay <ArrowRight size={16} /></a></nav>}</div>
