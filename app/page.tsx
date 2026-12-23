@@ -3,6 +3,7 @@ import { cms } from '@/lib/cms'
 import { BookingForm, Gallery, MobileNav } from '@/components/hotel-interactions'
 import { RoomPricing } from '@/components/room-pricing'
 import { EventSpace } from '@/components/event-space'
+import { BanquetHall } from '@/components/banquet-hall'
 
 const address = '222, Puri–Konark Marine Drive, Mohanipur, Puri, Odisha'
 const maps = 'https://www.google.com/maps/search/?api=1&query=222%2C%20Puri-Konark%20Marine%20Drive%2C%20Mohanipur%2C%20Puri%2C%20Odisha'
@@ -33,7 +34,7 @@ export default async function Page() {
 </div>
     <header className="header">
       <a href="#home" className="brand" aria-label="Hotel Rajhans home"><span className="brand-mark">R<span>✦</span></span><span><strong>HOTEL RAJHANS</strong><small>HOMESTAY & RESTAURANT</small></span></a>
-      <nav className="desktop-nav" aria-label="Main navigation"><a href="#home">Home</a><a href="#about">About Us</a><a href="#rooms">Rooms</a><a href="#events">Events</a><a href="#restaurant">Restaurant</a><a href="#amenities">Amenities</a><a href="#gallery">Gallery</a><a href="#contact">Contact Us</a></nav>
+      <nav className="desktop-nav" aria-label="Main navigation"><a href="#home">Home</a><a href="#about">About Us</a><a href="#rooms">Rooms</a><a href="#events">Events</a><a href="#banquet">Banquet</a><a href="#restaurant">Restaurant</a><a href="#amenities">Amenities</a><a href="#gallery">Gallery</a><a href="#contact">Contact Us</a></nav>
       <a className="header-book" href="#booking">BOOK YOUR STAY <ArrowRight size={15} /></a><MobileNav />
     </header>
     <section className="hero" aria-labelledby="hero-title">
@@ -48,6 +49,7 @@ export default async function Page() {
     })}</div><p className="room-note">For availability, please contact our manager directly.</p></div></section>
     <RoomPricing />
     <EventSpace />
+    <BanquetHall />
     <section id="restaurant" className="restaurant section wrap"><div className="restaurant-image"><img src="/images/dining.png" alt="Illustrative dining setting with Indian dishes" loading="lazy" /></div><div className="restaurant-copy"><p className="eyebrow"><span /> GATHER AROUND</p><h2>Good food.<br /><em>Better moments.</em></h2><p>Good hospitality is always better shared. Take a moment to enjoy a meal and make yourself at home at Hotel Rajhans.</p><p>For restaurant offerings and timings, speak with our manager.</p><a className="text-link" href="tel:+917008791633">ASK ABOUT DINING <ArrowRight size={16} /></a></div></section>
     <section id="amenities" className="amenities section"><div className="wrap"><div className="amenities-top"><div><p className="eyebrow light"><span /> THE LITTLE DETAILS</p><h2>Everything you need,<br /><em>nothing you don&apos;t.</em></h2></div><p>Thoughtful essentials for an easy, comfortable stay on the coast.</p></div><div className="amenity-grid"><div><Wifi /><h3>Free WiFi</h3><p>Stay connected throughout the property.</p></div><div><BedDouble /><h3>King-size beds</h3><p>Comfortable beds in every room.</p></div><div><Zap /><h3>Power backup</h3><p>A little extra peace of mind.</p></div><div><ShieldCheck /><h3>CCTV security</h3><p>Security across the property.</p></div><div><CreditCard /><h3>Card payments</h3><p>Accepted at the reception desk.</p></div><div><Sparkles /><h3>AC room comforts</h3><p>Air conditioning, TV and seating in AC rooms.</p></div></div></div></section>
     <section className="why section wrap"><p className="eyebrow"><span /> THE RAJHANS WAY</p><h2>A stay that feels <em>personal.</em></h2><div className="why-grid"><article><span>01</span><h3>Comfort, considered</h3><p>A king-size bed in every room and the essentials you need to settle in.</p></article><article><span>02</span><h3>Warm hospitality</h3><p>A welcoming team and a direct line to our manager when you need us.</p></article><article><span>03</span><h3>Come together</h3><p>Stay, dine and enjoy the simple pleasure of being away.</p></article></div></section>
