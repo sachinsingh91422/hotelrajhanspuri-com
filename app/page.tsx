@@ -26,7 +26,7 @@ export default async function Page() {
     YOUR STAY, MADE PERSONAL 
     <span className="topline-star">✦</span>
     <a href="tel:+917008791633">+91 70087 91633 | </a>
-    <a href="tel:+917008791633">
+    <a href="tel:+919102996110">
       Reception: +91 91029 96110
     </a>
   </span>
